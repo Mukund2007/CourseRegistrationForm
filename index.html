@@ -1,0 +1,359 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Course Registration Form</title>
+  </head>
+  <body>
+    <h1>Course Registration Form</h1>
+
+    <form action="" method="post">
+      <fieldset>
+        <legend>Personal Information</legend>
+
+        <table cellpadding="5">
+          <tr>
+            <td><label for="firstName">First Name:</label></td>
+            <td>
+              <input
+                type="text"
+                id="firstName"
+                name="firstName"
+                required
+                placeholder="Enter your first name"
+              />
+            </td>
+          </tr>
+          <tr>
+            <td><label for="surname">Surname:</label></td>
+            <td>
+              <input
+                type="text"
+                id="surname"
+                name="surname"
+                required
+                placeholder="Enter your surname"
+              />
+            </td>
+          </tr>
+          <tr>
+            <td><label for="mobile">Mobile :</label></td>
+            <td>
+              <input
+                type="tel"
+                id="mobile"
+                name="mobile"
+                required
+                placeholder="Enter your mobile number"
+              />
+            </td>
+          </tr>
+          <tr>
+            <td><label for="email">Email:</label></td>
+            <td>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                required
+                placeholder="example@example.com"
+              />
+            </td>
+          </tr>
+          <tr>
+            <td><label for="password">Password:</label></td>
+            <td>
+              <input type="password" id="password" name="password" required />
+            </td>
+          </tr>
+          <tr>
+            <td><label for="confirmPassword">Confirm Password:</label></td>
+            <td>
+              <input
+                type="password"
+                id="confirmPassword"
+                name="confirmPassword"
+                required
+              />
+            </td>
+          </tr>
+          <tr>
+            <td><label for="dob">Date of Birth:</label></td>
+            <td>
+              <input type="date" id="dob" name="dob" required />
+            </td>
+          </tr>
+          <tr>
+            <td><label for="age">Age:</label></td>
+            <td>
+              <input
+                type="number"
+                id="age"
+                required
+                placeholder="Enter your age"
+              />
+            </td>
+          </tr>
+          <tr>
+            <td><label>Gender:</label></td>
+            <td>
+              <input type="radio" name="gender" value="male" />
+              <label for="male">Male</label>
+              <input type="radio" name="gender" value="female" />
+              <label for="female">Female</label>
+              <input type="radio" name="gender" value="other" />
+              <label for="other">Other</label>
+            </td>
+          </tr>
+          <tr>
+            <td><label for="country">Select Country:</label></td>
+            <td>
+              <select id="country" name="country">
+                <option value="">-- Select --</option>
+                <option value="india">India</option>
+                <option value="usa">USA</option>
+                <option value="uk">UK</option>
+                <option value="australia">Australia</option>
+              </select>
+            </td>
+          </tr>
+          <tr>
+            <td><label for="picture">Upload Picture:</label></td>
+            <td>
+              <input type="file" id="picture" name="picture" accept="image/*" />
+            </td>
+          </tr>
+          <tr>
+            <td colspan="2">
+              <button type="submit">Submit</button>
+            </td>
+          </tr>
+        </table>
+      </fieldset>
+
+      <!-- Additional Input Types (For Teaching) -->
+      <fieldset>
+        <legend>Additional Input Types (For Teaching)</legend>
+
+        <label for="website">Website URL</label>
+        <input
+          type="url"
+          id="website"
+          name="website"
+          placeholder="https://example.com"
+        /><br /><br />
+
+        <label for="search">Search</label>
+        <input
+          type="search"
+          id="search"
+          name="search"
+          placeholder="Search..."
+        /><br /><br />
+
+        <label for="age2">Age (number)</label>
+        <input type="number" id="age2" name="age2" value="25" /><br /><br />
+
+        <label for="experience">Experience Level (range)</label>
+        <input
+          type="range"
+          id="experience"
+          name="experience"
+          min="0"
+          max="10"
+        />
+        0-10<br /><br />
+
+        <label for="preferred-time">Preferred Time</label>
+        <input
+          type="time"
+          id="preferred-time"
+          name="preferred_time"
+        /><br /><br />
+
+        <label for="interview-datetime">Interview Date &amp; Time</label>
+        <input
+          type="datetime-local"
+          id="interview-datetime"
+          name="interview_datetime"
+        /><br /><br />
+
+        <label for="start-month">Preferred Start Month</label>
+        <input type="month" id="start-month" name="start_month" /><br /><br />
+
+        <label for="preferred-week">Preferred Week</label>
+        <input
+          type="week"
+          id="preferred-week"
+          name="preferred_week"
+        /><br /><br />
+
+        <label for="fav-color">Favorite Color</label>
+        <input
+          type="color"
+          id="fav-color"
+          name="fav_color"
+          value="#4a90d9"
+        /><br /><br />
+
+        <!-- Hidden Field -->
+        <input type="hidden" name="form-id" value="COURSE-REG-2026" />
+
+        <label for="primary-skill">Primary Skill (datalist)</label>
+        <input
+          type="text"
+          id="primary-skill"
+          name="primary_skill"
+          list="skills-list"
+          placeholder="Type to search..."
+        />
+        <datalist id="skills-list">
+          <option value="HTML"></option>
+          <option value="CSS"></option>
+          <option value="JavaScript"></option>
+          <option value="Python"></option>
+          <option value="Java"></option></datalist
+        ><br /><br />
+
+        <label for="specialization">Specialization (optgroup)</label>
+        <select id="specialization" name="specialization">
+          <option value="">-- Select --</option>
+          <optgroup label="Arts">
+            <option value="music">Music</option>
+            <option value="design">Design</option>
+          </optgroup>
+          <optgroup label="Technology">
+            <option value="web">Web Development</option>
+            <option value="data">Data Science</option>
+          </optgroup>
+          <optgroup label="Science">
+            <option value="biology">Biology</option>
+            <option value="physics">Physics</option>
+          </optgroup></select
+        ><br /><br />
+
+        <label for="hobbies">Hobbies (multiple select)</label><br />
+        <select id="hobbies" name="hobbies" multiple size="4">
+          <option value="reading">Reading</option>
+          <option value="coding">Coding</option>
+          <option value="gaming">Gaming</option>
+          <option value="music">Music</option>
+          <option value="sports">Sports</option></select
+        ><br />
+        <small>(Hold Ctrl/Cmd to select multiple)</small><br /><br />
+
+        <label for="documents">Documents (multiple files)</label>
+        <input
+          type="file"
+          id="documents"
+          name="documents"
+          multiple
+        /><br /><br />
+      </fieldset>
+
+      <br />
+
+      <!-- Important Attributes Demo -->
+      <fieldset>
+        <legend>Important Attributes Demo</legend>
+
+        <label for="readonly-field">readonly</label>
+        <input
+          type="text"
+          id="readonly-field"
+          name="readonly_field"
+          value="Cannot edit this"
+          readonly
+        /><br /><br />
+
+        <label for="disabled-field">disabled</label>
+        <input
+          type="text"
+          id="disabled-field"
+          name="disabled_field"
+          value="Disabled field"
+          disabled
+        /><br /><br />
+
+        <label for="autofocus-field">autofocus</label>
+        <input
+          type="text"
+          id="autofocus-field"
+          name="autofocus_field"
+          placeholder="Gets focus on page load"
+          autofocus
+        /><br /><br />
+
+        <label for="pattern-field">pattern (letters only)</label>
+        <input
+          type="text"
+          id="pattern-field"
+          name="pattern_field"
+          placeholder="Only A-Z"
+          pattern="[A-Za-z]+"
+          title="Letters only"
+        /><br /><br />
+      </fieldset>
+
+      <br />
+
+      <!-- Output Elements -->
+      <fieldset>
+        <legend>Output Elements</legend>
+
+        <label for="calc-output">output</label>
+        <output id="calc-output" name="calc_output">Result appears here</output
+        ><br /><br />
+
+        <label>progress (70%)</label>
+        <progress value="70" max="100"></progress><br /><br />
+
+        <label>meter (60%)</label>
+        <meter
+          value="0.6"
+          min="0"
+          max="1"
+          low="0.3"
+          high="0.8"
+          optimum="1.0"
+        ></meter
+        ><br /><br />
+      </fieldset>
+
+      <br />
+
+      <!-- Button Types -->
+      <fieldset>
+        <legend>Button Types</legend>
+
+        <label>input type="submit"</label>
+        <input type="submit" value="Submit Form" /><br /><br />
+
+        <label>input type="reset"</label>
+        <input type="reset" value="Reset Form" /><br /><br />
+
+        <label>input type="button"</label>
+        <input type="button" value="Click Me!" /><br /><br />
+
+        <label>input type="image"</label>
+        <input
+          type="image"
+          src="https://cdn.jsdelivr.net/gh/twitter/twemoji@14/assets/72x72/2b50.png"
+          alt="Star button"
+          width="32"
+          height="32"
+        /><br /><br />
+
+        <label>&lt;button&gt; element</label>
+        <button type="button">&#x1F389; Button Element</button><br /><br />
+      </fieldset>
+
+      <br />
+
+      <input type="submit" value="🔥 Submit Registration" />
+      &nbsp;
+      <input type="reset" value="🔄 Reset All" />
+    </form>
+  </body>
+</html>
